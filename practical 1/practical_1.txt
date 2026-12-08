@@ -1,0 +1,22 @@
+Experiment No. 1
+ 
+Aim: 
+Install C compiler (GCC/code:Blocks), set up IDE, compile and run the first "Hello, World!" program. Understand program Structure, preprocessors, and compilation flow.
+ 
+Concept Used: 
+1.Introduction to C programming language. 
+2.Installation and setup of GCC compiler and IDE. 
+3.Basic structure of a C program. 
+4.Use of preprocessor directives (#include <stdio.h>). 
+5.Use of the main() function and printf() statement. 
+6.Compilation and execution of a C program. 
+
+C Compilation Flow (4 Stages from Source Code to Executable):
+1. Preprocessing (`gcc -E hello.c -o hello.i`):
+   - Removes comments, expands macros (`#define`), and inserts the contents of header files (`#include <stdio.h>`), producing an expanded source file (`.i`).
+2. Compilation (`gcc -S hello.i -o hello.s`):
+   - Translates the preprocessed C code into target-architecture Assembly language instructions (`.s`).
+3. Assembly (`gcc -c hello.s -o hello.o`):
+   - Converts assembly instructions into machine-readable binary object code (`.o` or `.obj`).
+4. Linking (`gcc hello.o -o hello.exe` or `./hello`):
+   - Links the object file with precompiled standard library routines (such as `printf` from `libc`) to produce the final standalone executable binary (`hello.exe` on Windows or `a.out` / `hello` on Linux/macOS)
