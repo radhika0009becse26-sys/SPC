@@ -1,0 +1,30 @@
+Experiment No.-6
+ 
+Aim : 
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sampIe arithmetic operations. 
+ 
+Concept Used: 
+1.Understanding different data types in C (int, float, double, char). 
+2.Use of type modifiers (short, long, signed, unsigned). 
+3.Finding the size of data types using the sizeof() operator. 
+4.Performing basic arithmetic operations (addition, subtraction, multiplication and division). 
+5.Use of format specifiers (%d, %f, %lf, %c). 
+6.Displaying results using printf(). 
+
+4 Stages of C Compilation Flow 
+
+1. Preprocessing (datatypes_modifiers.c -> datatypes_modifiers.i)
+   Command: gcc -E datatypes_modifiers.c -o datatypes_modifiers.i
+   Action: Strips comments and inserts <stdio.h> header declarations (printf, size_t) into the source file.
+
+2. Compilation (datatypes_modifiers.i -> datatypes_modifiers.s)
+   Command: gcc -S datatypes_modifiers.i -o datatypes_modifiers.s
+   Action: Evaluates sizeof() expressions at compile time based on target architecture ABI, checks type modifiers (short, long, unsigned), and translates arithmetic operations into Assembly instructions.
+
+3. Assembly (datatypes_modifiers.s -> datatypes_modifiers.o)
+   Command: gcc -c datatypes_modifiers.s -o datatypes_modifiers.o
+   Action: Converts Assembly instructions into machine-readable binary object code.
+
+4. Linking (datatypes_modifiers.o -> datatypes_modifiers / datatypes_modifiers.exe)
+   Command: gcc datatypes_modifiers.o -o datatypes_modifiers
+   Action: Links object code with the C Standard Library (printf) to produce the final executable.
