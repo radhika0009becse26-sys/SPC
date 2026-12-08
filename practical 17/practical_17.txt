@@ -1,0 +1,44 @@
+Experiment No. 17
+ 
+Aim : Write a program to print the following pattern:  
+           1   2   3   4   5  6             
+           7   8   9  10  11  12           
+          13   14  15 16  17  18 
+          19   20  21 22  23  24 
+          25   26  27 28  29  30 
+          31   32  33 34  35  36 
+ 
+ 
+ Concept used : 
+ Nested for Loops 
+•	Outer for loop: Controls the number of rows. 
+•	Inner for loop: Prints numbers in each row. 
+•	A variable num stores the numbers and increases by 1 after every print. 
+
+
+C Compilation Flow (Step-by-Step):
+
+Stage 1: Preprocessing (.c -> .i)
+Expands #include <stdio.h> and resolves macros/comments.
+Command:
+gcc -E pattern.c -o pattern.i
+
+Stage 2: Compilation (.i -> .s)
+Translates preprocessed C code into assembly instructions for your CPU architecture.
+Command:
+gcc -S pattern.i -o pattern.s
+
+Stage 3: Assembly (.s -> .o)
+Converts assembly code into machine code (an object file) with unresolved external references like printf.
+Command:
+gcc -c pattern.s -o pattern.o
+
+Stage 4: Linking (.o -> executable)
+Links pattern.o with standard C runtime libraries (such as glibc / printf) to produce the executable binary.
+Command:
+gcc pattern.o -o pattern
+
+Stage 5: Execution
+Runs the compiled program and prints the 1..36 grid.
+Command:
+./pattern
