@@ -1,0 +1,21 @@
+Experiment No. 2 
+
+Aim: Write a simple C program to print “Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+ 
+Concept Used:  
+1.Basic syntax and structure of a C program. 
+2.Use of the main() function. 
+3.Use of comments in C programming. 
+4.Use of the #include <stdio.h> header file. 
+5.Use of the printf() function to display output. 
+6.Compilation and execution of a C program. 
+
+C Compilation Flow (4 Stages): hello_c.c
+
+1. Preprocessing (hello_c.c -> hello_c.i)
+   Command: gcc -E hello_c.c -o hello_c.i
+   Action: Removes comments, expands macros, and inserts <stdio.h> header contents.
+
+2. Compilation (hello_c.i -> hello_c.s)
+   Command: gcc -S hello_c.i -o hello_c.s
+   Action: Checks C syntax (main(), semicolons, braces) and converts code into Assembly language.
