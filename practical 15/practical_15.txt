@@ -1,0 +1,36 @@
+Experiment No. 15
+
+Aim : 
+Write the following programs using switch case statement : 
+(i)	To check that an input alphabet is vowel or consonant 
+(ii)	To check whether a number is positive , negative or zero  
+  
+Concept Used : 
+# Check that an input alphabet is vowel Or consonant 
+Switch Case Statement in C 
+ 
+A switch statement is a decision-making statement used to execute one block of code from multiple choices based on the value of an expression. 
+In this program, the switch case statement checks whether the entered alphabet is a vowel or a consonant. 
+
+  # To check whether a number is positive , negative or zero  
+Concept Used 
+Switch Case Statement and Ternary Operator in C 
+ 
+A switch case is a decision-making statement used to execute a particular block of code based on a given expression. 
+ 
+In this program, the switch case statement is used with a ternary operator (?:) to check whether a number is positive, negative or zero. 
+
+ 
+Important concepts used: 
+-Switch: Selects a matching case. 
+-Case: Checks a particular character. 
+-Break: Terminates the switch statement. 
+-Default: Executes when no case matches. 
+-Character variable (char): Stores the input alphabet. 
+1.There are five vowels in English: a, e, i, o, u (both uppercase and lowercase). 
+2.Logic / Working 
+3.Take an alphabet as input from the user. 
+4.Use the switch statement. 
+5.Check whether the character is a, e, i, o, u or their uppercase forms. 
+6.If any vowel matches, print "Vowel". 
+7.Otherwise, check the default case and print "Consonant" 
