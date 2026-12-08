@@ -1,0 +1,19 @@
+Experiment No. 8 
+ 
+Aim:
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Objective:
+Build an SEO-friendly online college course webpage in HTML5 using essential <head> metadata (charset, viewport, description, keywords, author, robots, Open Graph tags), a browser tab favicon, a descriptive <title>, clean heading hierarchy, and semantic HTML5 tags to improve search engine indexing and accessibility.
+
+Key SEO, Metadata & Semantic Elements Used:
+1. Essential Meta Tags (<meta>):
+   - charset="UTF-8": Ensures proper character encoding across all languages and symbols.
+   - name="viewport": Enables mobile responsiveness (critical for Google's mobile-first indexing).
+2. Favicon (<link rel="icon" ...>): Displays a custom small icon next to the page title in the browser tab and bookmarks.
+3. Descriptive Page Title (<title>): Includes primary keywords (course name, code, and college) within 50–60 characters for strong SEO ranking.
+4. Heading Hierarchy (<h1> to <h3>): Uses a single keyword-rich <h1> for the main course title, followed by logical <h2> and <h3> subheadings.
+5. Semantic HTML5 & Image SEO (<header>, <nav>, <main>, <section>, <article>, <footer>, <img alt="...">): Gives clear structural meaning to crawlers and provides descriptive alt text for images. 
+
+Conclusion- 
+Through this practical, I learned how to create a college course webpage using HTML5 and basic CSS. I understood the use of meta tags, page title, and favicon. I also learned to organize webpage content using semantic elements such as <header>, <nav>, <section>, and <footer>. Additionally, I used basic CSS properties to improve the appearance of the webpage. Overall, this practical improved my understanding of webpage structure, basic styling, and SEO practices. 
