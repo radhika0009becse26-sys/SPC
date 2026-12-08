@@ -1,0 +1,19 @@
+Experiment No. 12 
+ 
+Aim:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Objective:
+Build a styled HTML5 student profile webpage that showcases basic CSS selectors (element, class, ID, attribute), combinators (descendant, child, adjacent sibling), the CSS specificity hierarchy, and property inheritance in action.
+
+Key CSS Concepts Demonstrated:
+1. Basic Selectors:
+   - Element Selector (body, p, h2): Targets all elements of that HTML tag.
+   - Class Selector (.profile-card, .skill-tag): Reusable styles applied to multiple elements.
+   - ID Selector (#student-header): Unique style applied to one specific element.
+   - Attribute Selector (a[target="_blank"], input[type="email"]): Targets elements based on the presence or value of an HTML attribute.
+2. Combined Selectors (Combinators):
+   - Descendant Selector (.education-list li): Targets all <li> elements nested anywhere inside .education-list.
+   - Child Selector (.contact-box > p): Targets only direct <p> children of .contact-box.
+   - Adjacent Sibling Selector (h2 + p): Targets the first <p> immediately following an <h2>.
+3. CSS Specificity Hierarchy:
