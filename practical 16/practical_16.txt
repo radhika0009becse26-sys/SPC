@@ -1,0 +1,28 @@
+ Experiment No. 16
+Aim : Write a program to print the following patterns:
+(a)
+  * 
+	* *
+	* * *
+	* * * *
+	* * * * *
+	* * * * * *
+ 
+(b)       *
+	      * * 
+	    * * * 
+	  * * * * 
+	* * * * *    
+* * * * * *  
+ 
+ 
+ Concept used : 
+The concept used is Nested Loops (for loop inside another for loop). 
+We use two for loops: 
+1.	Outer loop: Controls the number of rows. 
+2.	Inner loop: Prints stars (*) in each row. 
+3.	printf("* "); prints a star. 
+4.	printf("\n"); moves to the next line after each row. 
+ 
+       
+   
