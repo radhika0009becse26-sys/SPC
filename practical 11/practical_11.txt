@@ -1,0 +1,22 @@
+Experiment No. 11
+ 
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Objective:
+Build a styled HTML5 webpage that applies all three CSS implementation methods (inline, internal, and external) while demonstrating CSS selectors, color formats, measurement units, typography properties, and text formatting rules.
+
+Key CSS Concepts Demonstrated:
+1. Three Ways to Apply CSS:
+   - External CSS (<link rel="stylesheet" href="style.css">): Stores global styles in a separate .css file for reusability across pages.
+   - Internal CSS (<style> inside <head>): Defines page-specific styles within the HTML document.
+   - Inline CSS (style="..." attribute): Applies quick, single-element overrides directly on an HTML tag (highest specificity).
+2. CSS Selectors:
+   - Universal Selector (*): Resets default browser margins/padding.
+   - Element / Tag Selector (body, h1, p): Styles all instances of a specific tag.
+   - Class Selector (.card, .highlight): Targets multiple elements sharing a class attribute.
+   - ID Selector (#main-banner): Targets a single unique element on the page.
+   - Group & Descendant Selectors (h2, h3 and nav a): Styles multiple elements together or elements nested inside a parent.
+
+Conclusion- 
+Through this practical, I learned how to create and style an informative college webpage using HTML and CSS. I understood how to use inline, internal, and external CSS to apply different styles to webpage elements. I also learned about different CSS selectors, such as element, class, and ID selectors, to style specific parts of a webpage. Additionally, I understood how to use different colours, units, typography, and text styling properties like font-family, font-size, text-align, and text-decoration. This practical helped me understand how CSS can improve the appearance, layout, spacing, and readability of a webpage and make it more attractive and user-friendly. 
