@@ -1,0 +1,22 @@
+Experiment No. 14
+
+Aim:
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Objective:
+Build a responsive cafe/restaurant food menu webpage using CSS Flexbox properties to control layout direction, multi-row wrapping, horizontal/vertical alignment, consistent gaps, and flexible card sizing across desktop, tablet, and mobile screens.
+
+Key CSS Flexbox Properties Demonstrated:
+1. Flex Container (display: flex):
+   - Turns parent containers (.navbar, .menu-container, .card-header, .menu-card) into flexible layout contexts.
+2. Flex Direction (flex-direction):
+   - Uses row for horizontal navigation bars and card headers, and column inside each .menu-card so the price and order button align cleanly at the bottom.
+3. Wrapping (flex-wrap: wrap):
+   - Allows menu cards to wrap automatically onto new rows when the viewport narrows, making the catalogue responsive without complex media queries.
+4. Alignment (justify-content & align-items):
+   - justify-content: space-between pushes logo and links (or dish title and price) to opposite ends.
+   - justify-content: center centers the wrapped menu grid on the page.
+   - align-items: center vertically centers text and badges along the cross-axis.
+
+Conclusion –
+Through this practical, I learned how to create a responsive food menu webpage using HTML and CSS Flexbox. I understood how to use properties such as display, justify-content, align-items, flex-direction, flex-wrap, gap and flex to arrange and size different food cards. I also learned how to use media queries to adjust the webpage layout for smaller screens. This practical improved my understanding of responsive web design and Flexbox layout.
