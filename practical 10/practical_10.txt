@@ -1,0 +1,17 @@
+Experiment No. 10 
+ 
+Aim:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Objective:
+Enhance the college/student portal webpage following Web Content Accessibility Guidelines (WCAG) so that users relying on screen readers, keyboard-only navigation, or assistive technologies can browse, read, and submit forms effortlessly.
+
+Key Accessibility (a11y) Features Implemented:
+1. Skip-to-Main-Content Link (<a href="#main-content" class="skip-link">): Allows keyboard and screen-reader users to bypass repetitive navigation links and jump directly to main content.
+2. Semantic Landmarks & ARIA Roles (<header>, <nav aria-label="...">, <main>, <section aria-labelledby="...">, <footer>): Defines clear structural regions for assistive technology navigation.
+3. Keyboard-Friendly Navigation & Focus Indicators (:focus-visible): Preserves high-contrast visible focus rings around links, buttons, and inputs so keyboard users always see where they are on the page.
+4. Meaningful Image Alternative Text (alt="..."): Describes the informational purpose of images (and uses alt="" for purely decorative icons).
+5. Accessible Form Controls (<label for="...">, <fieldset>, <legend>, aria-required="true", aria-describedby): Explicitly binds every input to its label, links helper hints to fields, and groups related controls logically.
+
+Conclusion- 
+Through this practical, I learned how to create an accessible college student portal using semantic HTML elements such as <header>, <nav>, <main>, <section>, and <footer>. I understood how to use meaningful labels, alternative text for images, and accessible form controls to make the webpage easier to understand and use. I also learned how attributes like for, id, required, and arialabel improve accessibility. Additionally, I understood the importance of keyboard-friendly navigation and proper form organization in making a webpage usable for a wider range of users. 
