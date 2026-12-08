@@ -1,0 +1,20 @@
+Experiment No. 13
+
+Aim:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Objective:
+Build a clean product/service showcase webpage demonstrating the CSS Box Model (content, padding, border, margin), explicit width/height sizing, solid and gradient backgrounds, and box-sizing: border-box so card dimensions remain predictable without overflowing.
+
+Key CSS Box Model & Layout Properties Used:
+1. box-sizing: border-box:
+   - Ensures that an element's declared width and height include its content, padding, and border—preventing cards from growing larger than intended.
+2. Width & Height (width, max-width, min-height, height):
+   - Sets consistent dimensions for card containers (width: 300px) and header banners (height: 120px) so multiple cards align evenly.
+3. Padding (padding):
+   - Creates inner breathing room between the card's border and its text/buttons (e.g., padding: 20px inside the card body).
+4. Borders & Border Radius (border, border-top, border-radius):
+   - Defines crisp card outlines (border: 1px solid #cbd5e1), top accent stripes, and rounded corners (border-radius: 10px).
+
+Conclusion-
+This program demonstrates the use of CSS box model properties to design an attractive product and service card layout. It uses margin, padding, borders, background colours, width, height and the box-sizing property to arrange and style the cards properly. The box-sizing: border-box property helps maintain the specified dimensions of each card by including padding and borders within its total width and height.
