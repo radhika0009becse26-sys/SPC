@@ -1,0 +1,18 @@
+Experiment No. 7 
+ 
+Aim:
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Objective:
+Upgrade the college student registration form with built-in HTML5 client-side form validation attributes so browsers verify user input formats, lengths, and numeric/date ranges automatically before form submission without needing JavaScript.
+
+Key HTML5 Validation Attributes Used:
+1. required: Prevents form submission if a mandatory field is left empty.
+2. pattern: Validates text input against a Regular Expression (RegEx) (e.g., university roll number format or 10-digit mobile number), paired with title to show a helpful hint on mismatch.
+3. minlength & maxlength: Enforces minimum and maximum character lengths for strings like passwords, usernames, or addresses.
+4. min & max: Restricts numeric inputs (e.g., age or 12th percentage) and date inputs (e.g., Date of Birth) to valid ranges.
+5. Semantic Input Types (type="email", type="tel", type="number", type="date", type="url"): Automatically validates email syntax, numeric steps, calendar dates, and web URLs.
+6. step & autocomplete / readonly: Controls decimal increments (e.g., step="0.01" for percentage/CGPA) and improves usability.
+
+Conclusion- 
+Through this practical, I learned how to implement HTML5 form validation in a student registration form. I understood the use of attributes such as required, pattern, min, max, minlength, and maxlength to restrict and validate user input. I also learned how the email input type checks email format and how validation prevents users from submitting incorrect or incomplete information. Overall, this practical improved my understanding of creating accurate and user-friendly forms using HTML5 validation
