@@ -1,0 +1,21 @@
+Experiment No.3 
+
+Aim - Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code. 
+ 
+Concept Used: 
+1.Understanding preprocessor directives in C. 
+2.Use of #include <stdio.h> header file. 
+3.Defining constants using the #define macro. 
+4.Use of macros in C programming. 
+5.Understanding single-line (//) and multi-line (/* */) comments. 
+6.Comments are ignored by the compiler and do not affect program execution. 
+
+C Compilation Flow
+
+1. Preprocessing (macros_demo.c -> macros_demo.i)
+   Command: gcc -E macros_demo.c -o macros_demo.i
+   Action: Strips all comments (/* ... */ and //), replaces PI with 3.14159 and AREA(radius) with (3.14159 * (radius) * (radius)), and inserts <stdio.h> contents.
+
+2. Compilation (macros_demo.i -> macros_demo.s)
+   Command: gcc -S macros_demo.i -o macros_demo.s
+   Action: Checks C syntax on the expanded code and translates it into Assembly language instructions.
