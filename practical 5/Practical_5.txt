@@ -1,0 +1,31 @@
+Experiment No.5
+ 
+Aim: 
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope. 
+ 
+Concept Used: 
+1.Declaration and initialization of variables. 
+2.Use of different data types (int, float, char). 
+3.Declaration of constants using the const keyword. 
+4.Understanding variable naming conventions. 
+5.Understanding local and global variable scope. 
+6.Displaying values using the printf() function. 
+7.Use of format specifiers (%d, %f, %c). 
+ 
+4 Stages of C Compilation Flow
+
+1. Preprocessing (variables_scope.c -> variables_scope.i)
+   Command: gcc -E variables_scope.c -o variables_scope.i
+   Action: Strips comments, replaces MAX_SCORE with 100, and inserts <stdio.h> declarations into the source file.
+
+2. Compilation (variables_scope.i -> variables_scope.s)
+   Command: gcc -S variables_scope.i -o variables_scope.s
+   Action: Checks variable naming rules, data types (int, float, char), const immutability, and lexical scope boundaries (global, function, block), then converts the code into Assembly language.
+
+3. Assembly (variables_scope.s -> variables_scope.o)
+   Command: gcc -c variables_scope.s -o variables_scope.o
+   Action: Converts Assembly instructions into machine-readable binary object code, allocating symbol table entries for global and local variables.
+
+4. Linking (variables_scope.o -> variables_scope / variables_scope.exe)
+   Command: gcc variables_scope.o -o variables_scope
+   Action: Links object code with the C Standard Library (printf) to generate the final executable.
