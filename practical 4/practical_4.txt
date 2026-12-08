@@ -1,0 +1,30 @@
+Experiment No.4
+ 
+Aim : 
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way. 
+ 
+Concept Used: 
+1.Taking user input using scanf() and fgets(). 
+2.Displaying output using printf(). 
+3.Use of variables and data types (char, int, float). 
+4.Use of format specifiers (%s, %d, %f). 
+5.Basic input and output operations in C. 
+6.Formatted display of user details. 
+
+4 Stages of C Compilation Flow 
+
+1. Preprocessing (student_details.c -> student_details.i)
+   Command: gcc -E student_details.c -o student_details.i
+   Action: Strips comments and inserts <stdio.h> header declarations (printf, scanf) into the source file.
+
+2. Compilation (student_details.i -> student_details.s)
+   Command: gcc -S student_details.i -o student_details.s
+   Action: Checks syntax and data types (char[], int, float) and translates the code into Assembly language.
+
+3. Assembly (student_details.s -> student_details.o)
+   Command: gcc -c student_details.s -o student_details.o
+   Action: Converts Assembly instructions into machine-level binary object code.
+
+4. Linking (student_details.o -> student_details / student_details.exe)
+   Command: gcc student_details.o -o student_details
+   Action: Links object code with the C Standard Library (printf, scanf) to generate the final executable.
