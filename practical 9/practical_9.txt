@@ -1,0 +1,18 @@
+Experiment No. 9 
+ 
+Aim:
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+Objective:
+Build a clean, user-friendly student portal webpage combining semantic HTML5 and basic embedded CSS3 to apply core UI/UX principles—visual hierarchy, consistent color palette, clear spacing, readable typography, accessible forms, primary/secondary buttons, and interactive user feedback messages.
+
+Key UI/UX & Web Design Principles Applied:
+1. Visual Hierarchy & Consistency:
+   - Uses a unified color scheme (deep navy primary, crisp light-gray canvas, white content cards) and consistent sans-serif typography so students can scan sections effortlessly.
+2. Clear Navigation (<nav>):
+   - A sticky, high-contrast top navigation bar with hover states allows instant access to Dashboard, Courses, Support Form, and Announcements.
+3. Structured Content Cards (<section>, <article>):
+   - Groups related information into clean, padded cards with subtle borders and generous whitespace to prevent cognitive overload.
+
+Conclusion- 
+Through this practical, I learned how to create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. I understood how to use HTML elements such as <header>, <nav>, <section>, <form>, <input>, <select>, and <textarea> to organize content and collect student information. I also learned how to create navigation links to different sections of the webpage and use buttons to perform basic actions. Additionally, I applied basic UI/UX principles and CSS styling to make the webpage more attractive, consistent, user-friendly, and easy to navigate. 
